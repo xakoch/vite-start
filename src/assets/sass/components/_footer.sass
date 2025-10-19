@@ -1,0 +1,48 @@
+// Footer
+
+.footer
+	background-color: $dark
+	color: $white
+	padding: $spacing-xl 0 $spacing-md
+
+	&__container
+		+container
+
+	&__content
+		display: grid
+		grid-template-columns: 1fr
+		gap: $spacing-lg
+		margin-bottom: $spacing-lg
+
+		+media-md
+			grid-template-columns: repeat(3, 1fr)
+
+	&__section
+		h3
+			color: $white
+			margin-bottom: $spacing-md
+
+		p
+			color: rgba($white, 0.8)
+
+		ul
+			list-style: none
+			padding: 0
+
+			li
+				margin-bottom: $spacing-sm
+
+				a
+					color: rgba($white, 0.8)
+					text-decoration: none
+					+transition
+
+					&:hover
+						color: $white
+
+	&__bottom
+		border-top: 1px solid rgba($white, 0.1)
+		padding-top: $spacing-md
+		text-align: center
+		color: rgba($white, 0.6)
+		font-size: 0.875rem

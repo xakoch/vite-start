@@ -1,0 +1,29 @@
+// About page styles
+
+.about
+	padding: $spacing-xl 0
+
+	&__container
+		+container
+
+	&__content
+		display: grid
+		grid-template-columns: 1fr
+		gap: $spacing-lg
+		align-items: center
+
+		+media-lg
+			grid-template-columns: 1fr 1fr
+
+	&__image
+		width: 100%
+		height: auto
+		border-radius: $border-radius-lg
+
+	&__text
+		h2
+			margin-bottom: $spacing-md
+
+		p
+			margin-bottom: $spacing-md
+			line-height: 1.8

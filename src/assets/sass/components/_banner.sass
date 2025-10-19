@@ -1,0 +1,46 @@
+// Banner
+
+.banner
+	position: relative
+	background-color: $primary
+	color: $white
+	padding: $spacing-xl 0
+	overflow: hidden
+
+	+media-md
+		padding: ($spacing-xl * 2) 0
+
+	&__container
+		+container
+		position: relative
+		z-index: 1
+
+	&__content
+		max-width: 600px
+
+	&__title
+		font-size: 2.5rem
+		margin-bottom: $spacing-md
+		color: $white
+
+		+media-md
+			font-size: 3.5rem
+
+	&__text
+		font-size: 1.125rem
+		margin-bottom: $spacing-lg
+		opacity: 0.9
+
+	&__actions
+		display: flex
+		gap: $spacing-md
+		flex-wrap: wrap
+
+	&__background
+		position: absolute
+		top: 0
+		left: 0
+		width: 100%
+		height: 100%
+		object-fit: cover
+		opacity: 0.2

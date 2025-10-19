@@ -1,0 +1,18 @@
+testimonials:
+  - name: John Doe
+    position: CEO, Company Inc
+    avatar: /assets/img/avatar1.jpg
+    content: Excellent service! Highly recommended.
+    rating: 5
+
+  - name: Jane Smith
+    position: Marketing Director
+    avatar: /assets/img/avatar2.jpg
+    content: Professional team, great results.
+    rating: 5
+
+  - name: Bob Johnson
+    position: Product Manager
+    avatar: /assets/img/avatar3.jpg
+    content: Amazing experience working with this team.
+    rating: 5

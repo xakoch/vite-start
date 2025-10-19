@@ -1,0 +1,66 @@
+// Forms
+
+.form
+	&__group
+		margin-bottom: $spacing-md
+
+	&__label
+		display: block
+		margin-bottom: $spacing-xs
+		font-weight: $font-weight-bold
+		color: $dark
+
+	&__input,
+	&__textarea,
+	&__select
+		width: 100%
+		padding: $spacing-sm
+		border: 1px solid #ddd
+		border-radius: $border-radius
+		font-size: $font-size-base
+		+transition(border-color)
+
+		&:focus
+			outline: none
+			border-color: $primary
+			box-shadow: 0 0 0 3px rgba($primary, 0.1)
+
+		&::placeholder
+			color: $secondary
+
+	&__textarea
+		min-height: 120px
+		resize: vertical
+
+	&__select
+		appearance: none
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E")
+		background-repeat: no-repeat
+		background-position: right $spacing-sm center
+		padding-right: $spacing-lg
+
+	&__checkbox,
+	&__radio
+		margin-right: $spacing-xs
+
+	&__help
+		display: block
+		margin-top: $spacing-xs
+		font-size: 0.875rem
+		color: $secondary
+
+	&__error
+		display: block
+		margin-top: $spacing-xs
+		font-size: 0.875rem
+		color: $danger
+
+	&--inline
+		.form__group
+			display: flex
+			align-items: center
+			gap: $spacing-md
+
+		.form__label
+			margin-bottom: 0
+			flex-shrink: 0

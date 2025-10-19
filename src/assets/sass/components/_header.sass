@@ -1,0 +1,48 @@
+// Header
+
+.header
+	background-color: $white
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1)
+	position: sticky
+	top: 0
+	z-index: 1000
+
+	&__container
+		+container
+		+flex-between
+		padding-top: $spacing-md
+		padding-bottom: $spacing-md
+
+	&__logo
+		font-size: 1.5rem
+		font-weight: $font-weight-bold
+		color: $primary
+		text-decoration: none
+
+		&:hover
+			color: darken($primary, 10%)
+
+	&__menu
+		display: none
+
+		+media-md
+			display: flex
+			gap: $spacing-md
+
+	&__toggle
+		display: block
+		background: none
+		border: none
+		cursor: pointer
+		padding: $spacing-xs
+
+		+media-md
+			display: none
+
+		span
+			display: block
+			width: 25px
+			height: 3px
+			background-color: $dark
+			margin: 5px 0
+			transition: $transition-fast

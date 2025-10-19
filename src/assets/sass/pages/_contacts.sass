@@ -1,0 +1,50 @@
+// Contacts page styles
+
+.contacts
+	padding: $spacing-xl 0
+
+	&__container
+		+container
+
+	&__grid
+		display: grid
+		grid-template-columns: 1fr
+		gap: $spacing-xl
+
+		+media-lg
+			grid-template-columns: 1fr 1fr
+
+	&__info
+		h2
+			margin-bottom: $spacing-md
+
+	&__info-item
+		display: flex
+		align-items: flex-start
+		gap: $spacing-md
+		margin-bottom: $spacing-md
+
+	&__info-icon
+		flex-shrink: 0
+		width: 40px
+		height: 40px
+		display: flex
+		align-items: center
+		justify-content: center
+		background-color: rgba($primary, 0.1)
+		border-radius: 50%
+		color: $primary
+
+	&__info-content
+		flex: 1
+
+		h3
+			font-size: 1rem
+			margin-bottom: $spacing-xs
+
+		p
+			color: $secondary
+
+	&__form
+		h2
+			margin-bottom: $spacing-md

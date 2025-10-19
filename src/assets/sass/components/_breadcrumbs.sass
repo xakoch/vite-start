@@ -1,0 +1,35 @@
+// Breadcrumbs
+
+.breadcrumbs
+	display: flex
+	align-items: center
+	padding: $spacing-md 0
+	font-size: 0.875rem
+
+	&__list
+		display: flex
+		list-style: none
+		padding: 0
+		margin: 0
+		flex-wrap: wrap
+
+	&__item
+		display: flex
+		align-items: center
+
+		&:not(:last-child)::after
+			content: "/"
+			margin: 0 $spacing-xs
+			color: $secondary
+
+	&__link
+		color: $primary
+		text-decoration: none
+		+transition
+
+		&:hover
+			text-decoration: underline
+
+		&.active
+			color: $dark
+			pointer-events: none

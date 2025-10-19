@@ -1,0 +1,45 @@
+// Pagination
+
+.pagination
+	display: flex
+	justify-content: center
+	align-items: center
+	gap: $spacing-xs
+	margin: $spacing-lg 0
+
+	&__list
+		display: flex
+		list-style: none
+		padding: 0
+		margin: 0
+		gap: $spacing-xs
+
+	&__item
+		display: flex
+
+	&__link
+		display: flex
+		align-items: center
+		justify-content: center
+		min-width: 40px
+		height: 40px
+		padding: $spacing-xs $spacing-sm
+		border: 1px solid #ddd
+		border-radius: $border-radius
+		color: $dark
+		text-decoration: none
+		+transition
+
+		&:hover
+			background-color: $light
+			border-color: $primary
+
+		&.active
+			background-color: $primary
+			color: $white
+			border-color: $primary
+			pointer-events: none
+
+		&.disabled
+			opacity: 0.5
+			pointer-events: none
